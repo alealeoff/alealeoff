@@ -1,16 +1,43 @@
-## Hi there 👋
+[🇷🇺 Русский](#русский) · [🇬🇧 English](#english)
 
-<!--
-**alealeoff/alealeoff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+# Русский
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Привет! Я aleale 👋
+
+Создаю проекты, которые считаю полезными и которыми хочу пользоваться сам.
+
+### Текущие проекты
+
+- **AleLaunch** — альтернативное меню «Пуск» для Windows.
+
+### Мои интересы
+
+- Разработка программного обеспечения
+- Автоматизация и системное администрирование
+- Self-hosting и домашние серверы
+- 3D-моделирование и технологии
+
+Здесь я делюсь своими проектами, экспериментами и идеями.
+
+---
+
+# English
+
+# Hey! I'm aleale 👋
+
+I build things I'd actually use.
+
+### Current projects
+
+- **AleLaunch** — an alternative Start Menu for Windows.
+
+### Interests
+
+- Software development
+- Automation and system administration
+- Self-hosting and homelab
+- 3D modeling and technology
+
+This is where I share my projects, experiments and ideas.
